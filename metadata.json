@@ -1,0 +1,5 @@
+{
+  "name": "مترجم الأفلام المصري (SRT Translator)",
+  "description": "A high-end SRT subtitle translator that converts any subtitle file into authentic Egyptian Arabic dialect using Gemini AI, preserving timing and structure.",
+  "requestFramePermissions": []
+}
